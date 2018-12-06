@@ -1,3 +1,21 @@
+# Network Configuration
+By default Ubuntu uses the Network-Manger system which allows users to change network configurations. This, of course, is not practical for this setup.
+https://askubuntu.com/questions/249944/how-can-i-completely-remove-networkmanager
+Edit `/etc/network/interfaces`
+```
+# interfaces(5) file used by ifup(8) and ifdown(8)
+auto lo enp0s31f6
+iface lo inet loopback
+iface enp0s31f6 inet dhcp
+```
+Then check `/etc/resolv.conf` and edit if necessary
+```
+nameserver 127.0.0.53
+search gsu.edu
+```
+Then remove the Network-Manager feature with `apt-get remove --purge network-manager-gnome network-manager`
+
+
 # Auto FS on Ubuntu
 `apt install nfs; apt install autofs`
 Add to `/etc/auto.master`
