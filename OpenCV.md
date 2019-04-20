@@ -1,3 +1,12 @@
+# Using OpenCV on ARC
+The `cv2` module is currently available for Python 2.7. However it is not in the default location for Python modules. Users need add the new location to the system path:
+```
+import sys
+sys.path.insert('/opt/local/lib/python2.7/site-packages')
+import cv2
+print cv2.__version__
+```
+
 # Installation
 **Do not install OpenCV for Python with `pip`**
 ## mac OS
