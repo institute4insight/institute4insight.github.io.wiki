@@ -35,6 +35,9 @@ The following add-on packages have been installed
 - Download repo package from https://yum.postgresql.org/repopackages.php https://download.postgresql.org/pub/repos/yum/10/redhat/rhel-7-x86_64/pgdg-centos10-10-2.noarch.rpm
 - install using `yum localinstall pgdg-centos10-10-2.noarch.rpm; yum install postgresql10-server`
 - Data and configuration files are stored in `/panda/pgsql` (with symbolic link `var/lib/pgsql -> /panda/pgsql`
+- Run `/usr/pgsql-10/bin/postgresql-10-setup initdb` to initialize database
+- Start and enable `systemctl enable postgresql-10 && systemctl start postgresql-10`
 - Query server status with `systemctl status postgresql-10`
 - Configure `/panda/pgsql/10/data/pg_hba.conf` to allow remote access https://blog.bigbinary.com/2016/01/23/configure-postgresql-to-allow-remote-connection.html
 - Allow access through firewall
+- For admin set user to "postgres" `su - postgres -c "psql"`
