@@ -41,3 +41,6 @@ The following add-on packages have been installed
 - Configure `/panda/pgsql/10/data/pg_hba.conf` to allow remote access https://blog.bigbinary.com/2016/01/23/configure-postgresql-to-allow-remote-connection.html
 - Allow access through firewall
 - For admin set user to "postgres" `su - postgres -c "psql"`
+
+### Adminstrator Resources
+- https://tecadmin.net/how-to-install-phppgadmin-on-centos-using-yum/
