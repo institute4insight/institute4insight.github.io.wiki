@@ -23,19 +23,19 @@ Download all listed packages and install in the order. The "Base Installer" need
 The installer programs need to be run with administrative priviliges. The following shows screenshots of the steps on Windows 10. Linux and mac OS offer command line interfaces.
 
 Select "Express Installation". The installer may alert that Visual Studio is not installed. Ignore...we don't need it.
-![install_1](imgs/nvidia_install_1.png | width=400) 
-![install_1](imgs/nvidia_install_6.png | width=400)
+![install_1](imgs/nvidia_install_1.png) 
+![install_1](imgs/nvidia_install_6.png)
 
 A temporary folder is used to extract files from the archive. Use default path.
-![install_1](imgs/nvidia_install_2.png | width=400)
+![install_1](imgs/nvidia_install_2.png)
 
 The installer performs a compatibility check. If everything is in order it prompts for the user agreement.
-![install_1](imgs/nvidia_install_3.png | width=400)  ![install_1](imgs/nvidia_install_4.png | width=400)
+![install_1](imgs/nvidia_install_3.png)  ![install_1](imgs/nvidia_install_4.png)
 
 Installation may take a few minutes. If you selected the "network" type the installer will download additional files.
-![install_1](imgs/nvidia_install_7.png | width=400) ![install_1](imgs/nvidia_install_8.png | width=400) ![install_1](imgs/nvidia_install_9.png | width=400)
+![install_1](imgs/nvidia_install_7.png) ![install_1](imgs/nvidia_install_8.png) ![install_1](imgs/nvidia_install_9.png)
 
 One everything is completed the installer presents a summary screen.
-![install_1](imgs/nvidia_install_10.png | width=400)
+![install_1](imgs/nvidia_install_10.png)
 
 
