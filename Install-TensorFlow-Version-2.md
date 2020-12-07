@@ -1,7 +1,7 @@
 The recommended software version are 
 
 |Software| Version| Comment |
-|-----|-----|
+|-----|-----|---|
 |TensorFlow | 2.1.0 | Installed with Anaconda |
 |Python | 3.7 | |
 |NVidia CUDA | 10.2 | |
@@ -15,6 +15,6 @@ Select target operating system and installer type. For Windows-10 64 Bit select 
 
 Download all listed packages and install in the order. The "Base Installer" needs to be run first. Then apply the patches in their respective order.
 
-![NVidia Select Target](nvidia_packages.png)
+![NVidia Select Target](imgs/nvidia_packages.png)
 
 
