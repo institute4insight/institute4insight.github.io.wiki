@@ -8,6 +8,7 @@ The recommended software versions are:
 |Python | 3.7 | |
 |NVidia CUDA | 10.2 | |
 
+
 # Install NVidia Cuda 10.2
 Download CUDA 10.2 from https://developer.nvidia.com/cuda-10.2-download-archive?
 
@@ -38,4 +39,15 @@ Installation may take a few minutes. If you selected the "network" type the inst
 One everything is completed the installer presents a summary screen.
 ![install_1](imgs/nvidia_install_10.png)
 
+
+# Python 3.7 and TensorFlow 2.1 on Anaconda
+Regardless of which Python version you used to install Anaconda. This software allows users to create multiple **environments** with different Python versions.
+
+Create a new environment with Python 3.7:
+![Conda new environment](imgs/conda_create_new_environment.png)
+
+Then install the Tensorflow and Keras. While TensorFlow in version 2 no longer separates CPU and GPU installations, they still show up on Anaconda. Select the GPU version:
+![Conda install TF](imgs/conda_select_tf.png)
+
+Also install any other packages that are needed for your project.
 
