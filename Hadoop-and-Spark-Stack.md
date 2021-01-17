@@ -1,23 +1,23 @@
 <table>
  <tr>
   <td>HDFS
-  2.7.3</td>
+  3.2.1</td>
   <td>Apache Hadoop Distributed File
   System</td>
  </tr>
  <tr>
   <td>YARN
-  2.7.3</td>
+  3.2.1</td>
   <td>Apache Hadoop NextGen MapReduce
   (YARN)</td>
  </tr>
  <tr>
   <td>MapReduce2
-  2.7.3</td>
+  3.2.1</td>
   <td>Apache Hadoop NextGen MapReduce
   (YARN)</td>
  </tr>
- <tr>
+ <!-- <tr>
   <td>Tez
   0.7.0</td>
   <td>Tez is the next generation
@@ -81,23 +81,11 @@
   <td>Provides a single point of
   authentication and access for Apache Hadoop services in a cluster</td>
  </tr>
+-->
  <tr>
   <td>Spark
-  1.6.3</td>
-  <td>Apache Spark is a fast and
-  general engine for large-scale data processing.</td>
- </tr>
- <tr>
-  <td>Spark2
-  2.2.</td>
+  3.0.1</td>
   <td>Apache Spark is a fast and
   general engine for large-scale data processing</td>
  </tr>
- <tr>
-  <td>Slider
-  0.92.0</td>
-  <td>A framework for deploying,
-  managing and monitoring existing distributed applications on YARN.</td>
- </tr>
-
 </table>
