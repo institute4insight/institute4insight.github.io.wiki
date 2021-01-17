@@ -9,5 +9,7 @@ hdfs dfs -help
 
 Users can store their data files under `/user/$USER` where `$USER` is the login name of the account holder. This is equivalent to the `/home/$USER` directory. By default Spark reads from HDFS, starting with the `/user/$USER` directory if no absolute file-path is given.
 
-Public data files and project specific files are usually stored under `/data`. **Note:** data files may be kept in HDFS and the local file system under the same path. However, there are separate files and not synced automatically.
+Public data files and project specific files are usually stored under `/data`.
+
+**Note:** data files may be kept in HDFS and the local file system under the same path. However, there are separate files and not synced automatically.
  
