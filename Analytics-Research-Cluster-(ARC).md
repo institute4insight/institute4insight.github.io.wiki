@@ -21,14 +21,14 @@ Applications on ARC utilize the Hadoop and Apache Spark compute environments, an
 ## Servers ##
 <table>
 <tr><th>IP Address</th><th>Hostname</th></tr>
-<tr><td>131.96.22.38</td></td>arc.insight.gsu</td></tr>
-<tr><td>10.230.100.200</td></td>arc-files.insight.gsu</td></tr>
-<tr><td>10.230.100.202</td></td>ajax.insight.gsu</td></tr>
-<tr><td>10.230.100.212</td></td>arc-05.insight.gsu</td></tr>
-<tr><td>10.230.100.214</td></td>arc-06.insight.gsu</td></tr>
-<tr><td>10.230.100.216</td></td>arc-07.insight.gsu</td></tr>
-<tr><td>10.230.100.218</td></td>arc-08.insight.gsu</td></tr>
-<tr><td>10.230.100.220</td></td>arc-09.insight.gsu</td></tr>
-<tr><td>10.230.100.222</td></td>arc-10.insight.gsu</td></tr>
-<tr><td>10.230.100.224</td></td>arc-11.insight.gsu</td></tr>
+<tr><td>131.96.22.38</td><td>arc.insight.gsu</td></tr>
+<tr><td>10.230.100.200</td><td>arc-files.insight.gsu</td></tr>
+<tr><td>10.230.100.202</td><td>ajax.insight.gsu</td></tr>
+<tr><td>10.230.100.212</td><td>arc-05.insight.gsu</td></tr>
+<tr><td>10.230.100.214</td><td>arc-06.insight.gsu</td></tr>
+<tr><td>10.230.100.216</td><td>arc-07.insight.gsu</td></tr>
+<tr><td>10.230.100.218</td><td>arc-08.insight.gsu</td></tr>
+<tr><td>10.230.100.220</td><td>arc-09.insight.gsu</td></tr>
+<tr><td>10.230.100.222</td><td>arc-10.insight.gsu</td></tr>
+<tr><td>10.230.100.224</td><td>arc-11.insight.gsu</td></tr>
 </table>
