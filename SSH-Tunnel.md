@@ -33,4 +33,4 @@ Microsoft Windows users can use tools like
 3. MobaXterm https://mobaxterm.mobatek.net/
 
 ## See also:
-[[Login-with-SSH]], [[Password-less-SSH-Login]], [[SQL-Server]], [[Apache-Spark]]
+[[Login-with-SSH]], [[Password-less-SSH-Login]], [[SQL-Server]], [[Spark UI]]
