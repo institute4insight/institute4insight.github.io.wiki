@@ -6,9 +6,9 @@ Some systems like Hadoop and Spark provide convenient web-interfaces. However, t
 
 ## Useful SSH Tunnels
 <table>
-<tr><th>Yarn Manager and Spark UI Proxy</th><td>`ssh -fNL 8088:compute-14:8088 arc.insight.gsu.edu`</td></tr>
-<tr><th>Spark History Server</th><td>`ssh -fNL 18080:compute-14:18080 arc.insight.gsu.edu`</td></tr>
-<tr><th>PostgreSQL Server</th><td>`ssh -fNL 5432:sqlserver-1:5432 arc.insight.gsu.edu`</td></tr>
+<tr><th>Yarn Manager and Spark UI Proxy</th><td><code>ssh -fNL 8088:compute-14:8088 arc.insight.gsu.edu</code></td></tr>
+<tr><th>Spark History Server</th><td><code>ssh -fNL 18080:compute-14:18080 arc.insight.gsu.edu</code></td></tr>
+<tr><th>PostgreSQL Server</th><td><code>ssh -fNL 5432:sqlserver-1:5432 arc.insight.gsu.edu</code></td></tr>
 </table>
 
 ## Utilities for SSH Tunnels
@@ -32,3 +32,5 @@ Microsoft Windows users can use tools like
 2. SmarTTY https://sysprogs.com/SmarTTY/
 3. MobaXterm https://mobaxterm.mobatek.net/
 
+## See also:
+[[Login-with-SSH]], [[Password-less-SSH-Login]], [[SQL-Server]], [[Apache-Spark]]
