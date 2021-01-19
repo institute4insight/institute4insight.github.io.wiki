@@ -18,7 +18,7 @@ Applications on ARC utilize the Hadoop and Apache Spark compute environments, an
 <tr><td style="text-align: left">Hadoop/Spark </td><td style="text-align: right;">[[Hadoop and Spark Stack]]</td></tr>
 </table>
 
-## Servers ##
+## Servers
 <table>
 <tr><th>IP Address</th><th>Hostname</th></tr>
 <tr><td>131.96.22.38</td><td>arc.insight.gsu</td></tr>
@@ -32,3 +32,6 @@ Applications on ARC utilize the Hadoop and Apache Spark compute environments, an
 <tr><td>10.230.100.222</td><td>arc-10.insight.gsu</td></tr>
 <tr><td>10.230.100.224</td><td>arc-11.insight.gsu</td></tr>
 </table>
+
+## Server Nodes
+![Image of server rack](imgs/arc_cluster_image_small.jpg)
