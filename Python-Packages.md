@@ -1,4 +1,4 @@
-List of Python packages as of Sun Jan 17 16:14:34 EST 2021
+List of Python packages as of Sun Jan 24 00:00:06 EST 2021
 
 ```
 alembic==1.4.3
@@ -19,6 +19,7 @@ cycler==0.10.0
 decorator==4.4.2
 defusedxml==0.6.0
 entrypoints==0.3
+et-xmlfile==1.0.1
 findspark==1.4.2
 gitdb==4.0.5
 GitPython==3.1.12
@@ -26,6 +27,7 @@ idna==2.10
 ipykernel==5.4.2
 ipython==7.19.0
 ipython-genutils==0.2.0
+jdcal==1.4.1
 jedi==0.18.0
 Jinja2==2.11.2
 json5==0.9.5
@@ -54,6 +56,7 @@ nodejs==0.1.1
 notebook==6.1.6
 numpy==1.19.5
 oauthlib==3.1.0
+openpyxl==3.0.6
 optional-django==0.1.0
 packaging==20.8
 pamela==1.0.0
@@ -89,8 +92,10 @@ terminado==0.9.2
 testpath==0.4.4
 tornado==6.1
 traitlets==5.0.5
+Unidecode==1.1.2
 urllib3==1.26.2
 wcwidth==0.2.5
 webencodings==0.5.1
+xlrd==2.0.1
 
 ```
