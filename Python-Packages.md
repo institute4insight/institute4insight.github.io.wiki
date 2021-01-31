@@ -1,4 +1,4 @@
-List of Python packages as of Sun Jan 24 00:00:06 EST 2021
+List of Python packages as of Sun Jan 31 00:00:04 EST 2021
 
 ```
 alembic==1.4.3
@@ -24,15 +24,18 @@ findspark==1.4.2
 gitdb==4.0.5
 GitPython==3.1.12
 idna==2.10
-ipykernel==5.4.2
+ipykernel==5.4.3
 ipython==7.19.0
 ipython-genutils==0.2.0
+ipywidgets==7.6.3
 jdcal==1.4.1
 jedi==0.18.0
 Jinja2==2.11.2
 json5==0.9.5
 jsonschema==3.2.0
+jupyter==1.0.0
 jupyter-client==6.1.11
+jupyter-console==6.2.0
 jupyter-core==4.7.0
 jupyter-server==1.2.1
 jupyter-telemetry==0.1.0
@@ -41,6 +44,7 @@ jupyterlab==3.0.3
 jupyterlab-git==0.23.3
 jupyterlab-pygments==0.1.2
 jupyterlab-server==2.1.1
+jupyterlab-widgets==1.0.0
 kiwisolver==1.3.1
 Mako==1.1.3
 MarkupSafe==1.1.1
@@ -68,6 +72,7 @@ pickleshare==0.7.5
 Pillow==8.1.0
 prometheus-client==0.9.0
 prompt-toolkit==3.0.10
+psycopg2==2.8.4
 ptyprocess==0.7.0
 py4j==0.10.9.1
 pycparser==2.20
@@ -80,6 +85,8 @@ python-editor==1.0.4
 python-json-logger==2.0.1
 pytz==2020.5
 pyzmq==20.0.0
+qtconsole==5.0.2
+QtPy==1.9.0
 requests==2.25.1
 ruamel.yaml==0.16.12
 ruamel.yaml.clib==0.2.2
@@ -96,6 +103,7 @@ Unidecode==1.1.2
 urllib3==1.26.2
 wcwidth==0.2.5
 webencodings==0.5.1
+widgetsnbextension==3.5.1
 xlrd==2.0.1
 
 ```
