@@ -6,5 +6,8 @@ The cluster host several databases for structured and unstructured data. The dat
 |--------|-----------|------|------|--------|
 | <a href="SQL-Server#posgresql">Postgres</a> | sqlserver-1 | 5432 | SQL | all users |
 | MariaDB | sqlserver-2 | 3306 | SQL | all users |
-| MongoDB | mongodb-1 | 9999 | SQL | project specific |
+| MongoDB | mongodb-1 | 9999 | NoSQL | project specific |
+| ElasticSearch | elastic-1 | 0000 | NoSQL | project specific |
+| Neo4j |gremlin-1 | 0000 | Graph | project specific |
+
 
