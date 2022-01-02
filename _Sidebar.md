@@ -1,9 +1,11 @@
-* [[Home]]
-* [[Getting Started]]
-* [[Databases]]
-    * [[SQL]]
-    * [[Graph Databases]]
-    * [[MongoDb]]
+[[Home]]
+
+[[Getting Started]]
+
+[[Databases]]
+* [[SQL]]
+* [[Graph Databases]]
+* [[MongoDb]]
 
 
  
