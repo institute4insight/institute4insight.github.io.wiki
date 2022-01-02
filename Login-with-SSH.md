@@ -16,3 +16,7 @@ In most cases you can replace `ssh` with `mosh`:
 ```
 $ mosh myusername@arc.insight.gsu.edu
 ```
+
+***
+
+See [[MOSH Server Configuration]] for server setup.
