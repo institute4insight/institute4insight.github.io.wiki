@@ -25,7 +25,7 @@
   You should see a prompt ">". Type some text messages, hit "Enter"
 4. Open a new terminal for the consumer. Start consumer script ```/opt/bdp/kafka_2.13-2.7.0/bin/kafka-console-consumer.sh --bootstrap-server compute-9:9092 --topic probierTopic --from-beginning```
 
-## Setup
+## Setup Notes for System Administrator
 
 1. Install Java JDK 11 `yum -y install`
 2. Install Scala 2.13
