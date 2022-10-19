@@ -1,5 +1,5 @@
 
-| Resource | Operations | Configuration & User Accounts | Consumers |
+| Resource | Operations | Configuration & User Accounts | Projects |
 |----------|------------|-------------------------------|-----------|
 | [[MongoDb]] |            |                               |           |
 | [[Apache Kafka]] |            |                               |           |
