@@ -2,7 +2,7 @@
 2. [[Getting Started]]
 3. [[Scalable Computing]]
 3. [[Databases]]
-   1. [[SQL]]
+   1. [[SQL (Relational Databases)]]
    2. [[Graph Databases]]
    3. [[MongoDb]]
 5. [[Natural Language Processing]]
