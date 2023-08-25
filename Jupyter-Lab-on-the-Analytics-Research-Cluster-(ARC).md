@@ -12,9 +12,9 @@ If you're experiencing issues try this:
 2. Navigate to [http://arc.insight.gsu.edu](http://arc.insight.gsu.edu)
 3. If that doesn’t work, navigate to [http://10.230.100.254](http://10.230.100.254)
 You should see a page like this:
-ARC Front Page
+![ARC Front Page](https://github.com/institute4insight/institute4insight.github.io/blob/master/assets/images/arc_front_page.png)
 
 4. Try to navigate to [https://arc.insight.gsu.edu:8000/](https://arc.insight.gsu.edu:8000/)
 5. Alternatively try [https://10.230.100.254:8000/](https://10.230.100.254:8000/) You may see a screen like this when you visit for the first time. This is a page your web browser creates. It might look different for your browser.
-Warning Page in Browser
+![Warning Page in Browser](https://github.com/institute4insight/institute4insight.github.io/blob/master/assets/images/browser-self-signed-warning.png)
 6. Click on the “Advanced” button and read the fine print. The browser will offer you to visit the actual site…but it’s often hidden in the text.
