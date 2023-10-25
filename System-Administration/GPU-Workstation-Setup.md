@@ -1,4 +1,7 @@
 # Ubuntu LTS 22.04
+
+*This page is about setting up GPU workstations. Visit [[GPU Workstation User Manual]] to learn how to work on them.*
+
 Install Ubuntu LTS 22.04 server version from USB drive
 
 ## CUDA
@@ -18,6 +21,9 @@ pip3 install torch torchvision torchaudio --index-url https://download.pytorch.o
 ```
 - Reference: <https://stackoverflow.com/questions/70340812/how-to-install-pytorch-with-cuda-support-with-pip-in-visual-studio>
 
+
+
+<!----
 # Network Configuration
 By default Ubuntu uses the Network-Manger system which allows users to change network configurations. This, of course, is not practical for this setup.
 https://askubuntu.com/questions/249944/how-can-i-completely-remove-networkmanager
@@ -78,3 +84,4 @@ The following the ports are used: TCP/UDP 944
 
 # Python
 - `apt install python3-pip`
+---->
