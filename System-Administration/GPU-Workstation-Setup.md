@@ -1,3 +1,23 @@
+# Ubuntu LTS 22.04
+Install Ubuntu LTS 22.04 server version from USB drive
+
+## CUDA
+- Workstations with Nvidia Quadro P600 cards require CUDA driver 535 (higher versions are not compatible)
+- Install head-less with 
+```
+sudo apt install --no-install-recommends nvidia-cuda-toolkit nvidia-headless-535 nvidia-utils-535
+```
+- The installation adds the default `noveau` driver to the `modprobe` blacklist. Reboot workstation to load new driver
+- Test `nvidia-smi` 
+
+## Pytorch
+- Install `pip` with sudo apt install python3-pip
+- Install Pytorch with locally (for now)
+```
+pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu117 
+```
+- Reference: <https://stackoverflow.com/questions/70340812/how-to-install-pytorch-with-cuda-support-with-pip-in-visual-studio>
+
 # Network Configuration
 By default Ubuntu uses the Network-Manger system which allows users to change network configurations. This, of course, is not practical for this setup.
 https://askubuntu.com/questions/249944/how-can-i-completely-remove-networkmanager
