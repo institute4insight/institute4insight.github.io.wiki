@@ -16,10 +16,33 @@ sudo apt install --no-install-recommends nvidia-cuda-toolkit nvidia-headless-535
 ## Pytorch
 - Install `pip` with sudo apt install python3-pip
 - Install Pytorch with locally (for now)
+
 ```
 pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu117 
 ```
 - Reference: <https://stackoverflow.com/questions/70340812/how-to-install-pytorch-with-cuda-support-with-pip-in-visual-studio>
+
+## Docker
+- Installation https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-22-04
+- Discussion which to install `docker-ce` from [Docker.com](https://www.docker.com) or Ubuntu's own version `docker.io` here: https://stackoverflow.com/questions/45023363/what-is-docker-io-in-relation-to-docker-ce-and-docker-ee-now-called-mirantis-k
+
+### Nvidia Container Runtime
+- Configuration of docker containers with CUDA https://docs.docker.com/config/containers/resource_constraints/
+- Install 'nvidia-container-runtime' https://nvidia.github.io/nvidia-container-runtime/
+
+```
+curl -s -L https://nvidia.github.io/nvidia-container-runtime/gpgkey | \
+  sudo apt-key add -
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
+curl -s -L https://nvidia.github.io/nvidia-container-runtime/$distribution/nvidia-container-runtime.list | \
+  sudo tee /etc/apt/sources.list.d/nvidia-container-runtime.list
+sudo apt-get update
+```
+
+## Kubernetes
+- Instructions on installing Kubernetes on Ubuntu Linux
+
+
 
 
 
