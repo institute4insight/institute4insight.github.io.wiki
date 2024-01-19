@@ -13,6 +13,19 @@ sudo apt install --no-install-recommends nvidia-cuda-toolkit nvidia-headless-535
 - The installation adds the default `noveau` driver to the `modprobe` blacklist. Reboot workstation to load new driver
 - Test `nvidia-smi` 
 
+### GPU Server gpu-01.insight.gsu.edu
+- Server with 4x Nvidia L40 cards
+- Follow Nvidia's driver download page <>
+```
+wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb
+sudo dpkg -i cuda-keyring_1.1-1_all.deb
+sudo apt-get update
+sudo apt-get -y install cuda-toolkit-12-3
+# Driver install (open kernel flavor)
+sudo apt-get install -y nvidia-kernel-open-545
+sudo apt-get install -y cuda-drivers-545
+```
+
 ## Pytorch
 - Install `pip` with sudo apt install python3-pip
 - Install Pytorch with locally (for now)
