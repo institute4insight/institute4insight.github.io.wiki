@@ -5,7 +5,8 @@
 Install Ubuntu LTS 22.04 server version from USB drive
 
 ## CUDA
-- Workstations with Nvidia Quadro P600 cards require CUDA driver 535 (higher versions are not compatible)
+### Workstations with Nvidia Quadro P600
+- Nvidia Quadro P600 cards require CUDA driver 535 (higher versions are not compatible)
 - Install head-less with 
 ```
 sudo apt install --no-install-recommends nvidia-cuda-toolkit nvidia-headless-535 nvidia-utils-535
@@ -15,7 +16,7 @@ sudo apt install --no-install-recommends nvidia-cuda-toolkit nvidia-headless-535
 
 ### GPU Server gpu-01.insight.gsu.edu
 - Server with 4x Nvidia L40 cards
-- Follow Nvidia's driver download page <>
+- Follow Nvidia's driver download page <https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network>
 ```
 wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb
 sudo dpkg -i cuda-keyring_1.1-1_all.deb
