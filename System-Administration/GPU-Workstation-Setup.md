@@ -36,9 +36,25 @@ pip3 install torch torchvision torchaudio --index-url https://download.pytorch.o
 ```
 - Reference: <https://stackoverflow.com/questions/70340812/how-to-install-pytorch-with-cuda-support-with-pip-in-visual-studio>
 
-## Docker
+## Container
 - Installation https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-22-04
 - Discussion which to install `docker-ce` from [Docker.com](https://www.docker.com) or Ubuntu's own version `docker.io` here: https://stackoverflow.com/questions/45023363/what-is-docker-io-in-relation-to-docker-ce-and-docker-ee-now-called-mirantis-k
+
+### Install latest podman
+The default Ubuntu podman is version 3.X, we need 4.x for Cuda
+
+```
+sudo mkdir -p /etc/apt/keyrings
+curl -fsSL "https://download.opensuse.org/repositories/devel:kubic:libcontainers:unstable/xUbuntu_$(lsb_release -rs)/Release.key" \
+  | gpg --dearmor \
+  | sudo tee /etc/apt/keyrings/devel_kubic_libcontainers_unstable.gpg > /dev/null
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/devel_kubic_libcontainers_unstable.gpg]\
+    https://download.opensuse.org/repositories/devel:kubic:libcontainers:unstable/xUbuntu_$(lsb_release -rs)/ /" \
+  | sudo tee /etc/apt/sources.list.d/devel:kubic:libcontainers:unstable.list > /dev/null
+sudo apt-get update -qq
+sudo apt-get -qq -y install podman
+```
 
 ### Nvidia Container Runtime
 - Configuration of docker containers with CUDA https://docs.docker.com/config/containers/resource_constraints/
@@ -51,6 +67,21 @@ distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
 curl -s -L https://nvidia.github.io/nvidia-container-runtime/$distribution/nvidia-container-runtime.list | \
   sudo tee /etc/apt/sources.list.d/nvidia-container-runtime.list
 sudo apt-get update
+```
+
+Follow instructions at https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html
+
+Step 1
+```
+curl -fsSL https://nvidia.github.io/libnvidia-container/gpgkey | sudo gpg --dearmor -o /usr/share/keyrings/nvidia-container-toolkit-keyring.gpg   && curl -s -L https://nvidia.github.io/libnvidia-container/stable/deb/nvidia-container-toolkit.list |     sed 's#deb https://#deb [signed-by=/usr/share/keyrings/nvidia-container-toolkit-keyring.gpg] https://#g' |     sudo tee /etc/apt/sources.list.d/nvidia-container-toolkit.list
+```
+Step 2
+```
+sudo apt-get update
+```
+Step 3
+```
+sudo apt-get install -y nvidia-container-toolkit
 ```
 
 ## Kubernetes
