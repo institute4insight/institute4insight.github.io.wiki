@@ -61,6 +61,16 @@ curl -s -L https://nvidia.github.io/nvidia-container-runtime/$distribution/nvidi
 sudo apt-get update
 ```
 
+### Podman
+- Install podman containerization
+- Configure podman storage for non-rooted users /etc/containers/storage.conf ()
+
+Need to deal with SELinux
+```
+# mkdir -p /staging/containers/storage
+### semanage fcontext -a -e /var/lib/containers/storage /staging/containers/storage
+### restorecon -R -v /staging/containers/storage
+```
 
 ## Create Logical Volumes
 - [How to use LVM to manage storage devices](https://www.digitalocean.com/community/tutorials/how-to-use-lvm-to-manage-storage-devices-on-ubuntu-18-04)
