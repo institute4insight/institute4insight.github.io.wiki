@@ -63,7 +63,7 @@ sudo apt-get update
 
 ### Podman
 - Install podman containerization
-- Configure podman storage for non-rooted users /etc/containers/storage.conf ()
+- Configure podman storage for non-rooted users `/etc/containers/storage.conf` ([original file](https://github.com/containers/podman/blob/main/vendor/github.com/containers/storage/storage.conf)) 
 
 Need to deal with SELinux
 ```
