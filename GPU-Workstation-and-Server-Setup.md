@@ -61,6 +61,41 @@ curl -s -L https://nvidia.github.io/nvidia-container-runtime/$distribution/nvidi
 sudo apt-get update
 ```
 
+
+## Create Logical Volumes
+- [How to use LVM to manage storage devices](https://www.digitalocean.com/community/tutorials/how-to-use-lvm-to-manage-storage-devices-on-ubuntu-18-04)
+- [LVM manual page](https://manpages.ubuntu.com/manpages/xenial/man8/lvm.8.html)
+
+
+### Create staging disks
+
+```
+# pvcreate /dev/nvme1n1 /dev/nvme2n1
+  Physical volume "/dev/nvme1n1" successfully created.
+  Physical volume "/dev/nvme2n1" successfully created.
+# vgcreate staging-vg  /dev/nvme1n1 /dev/nvme2n1
+  Volume group "staging-vg" successfully created
+# lvcreate --type striped -i 2 -l 100%FREE -n staging-vol staging-vg
+  Using default stripesize 64.00 KiB.
+  Logical volume "staging-vol" created.
+# mkfs.xfs /dev/mapper/staging--vg-staging--vol 
+meta-data=/dev/mapper/staging--vg-staging--vol isize=512    agcount=32, agsize=58605232 blks
+         =                       sectsz=4096  attr=2, projid32bit=1
+         =                       crc=1        finobt=1, sparse=1, rmapbt=0
+         =                       reflink=1    bigtime=0 inobtcount=0
+data     =                       bsize=4096   blocks=1875367424, imaxpct=5
+         =                       sunit=16     swidth=32 blks
+naming   =version 2              bsize=4096   ascii-ci=0, ftype=1
+log      =internal log           bsize=4096   blocks=521728, version=2
+         =                       sectsz=4096  sunit=1 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+Discarding blocks...Done.
+# mkdir /staging
+# mount /dev/mapper/staging--vg-staging--vol /staging
+```
+
+
+
 ## Kubernetes
 - Instructions on installing Kubernetes on Ubuntu Linux
 
@@ -130,3 +165,5 @@ The following the ports are used: TCP/UDP 944
 # Python
 - `apt install python3-pip`
 ---->
+
+
