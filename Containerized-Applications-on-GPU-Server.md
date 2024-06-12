@@ -66,6 +66,9 @@ podman run \
 - Build with `podman build` ([doc](https://manpages.ubuntu.com/manpages/jammy/en/man1/docker-build.1.html))
 - Use `podman system prune -a` to clean-up
 
+## Design Patterns
+- Find example code at https://github.com/institute4insight/ArcDesignPatterns/tree/main/GPU/using-containers 
+
 ## Cleaning-up
 Container images are stored on the very fast, but of limited capacity, staging file system `/staging`. When you have finished your work, use this command to free up valuable disk space.
 ```
